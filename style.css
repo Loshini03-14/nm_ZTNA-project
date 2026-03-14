@@ -1,0 +1,196 @@
+/* Core Theme Variables */
+:root { 
+    --p: #00e5ff; 
+    --bg: #030712; 
+    --card: #111827; 
+}
+
+/* Smooth Scrolling for Navigation */
+html { scroll-behavior: smooth; }
+
+/* General Body Styling */
+body { 
+    margin: 0; 
+    font-family: 'Inter', sans-serif; 
+    background: var(--bg); 
+    color: white; 
+    overflow-x: hidden;
+}
+
+/* Navigation Bar Styling */
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 1rem 8%; 
+    background: rgba(3, 7, 18, 0.95); 
+    position: fixed; 
+    top: 0; 
+    width: 84%; 
+    z-index: 1000;
+}
+
+.nav-links { 
+    display: flex; 
+    align-items: center; 
+    list-style: none; 
+    gap: 25px; 
+}
+
+.nav-links a, .nav-login-link {
+    color: white; 
+    text-decoration: none; 
+    transition: 0.3s;
+    background: none; 
+    border: none; 
+    font-size: 1rem; 
+    cursor: pointer;
+}
+
+.nav-links a:hover, .nav-login-link:hover { color: var(--p); }
+
+/* Hero Section with Background Image */
+.hero { 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    padding: 80px 8%; 
+    box-sizing: border-box;
+    /* Added high-quality background image with dark overlay */
+    background: linear-gradient(rgba(3, 7, 18, 0.7), rgba(3, 7, 18, 0.8)), 
+                url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+/* Common Section Layout */
+.section { 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    padding: 80px 8%; 
+}
+
+.alt-bg { background: var(--card); }
+
+/* Dashboard Grid Layout */
+.dashboard-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    width: 100%; 
+}
+
+.db-card { 
+    background: #1f2937; 
+    padding: 30px; 
+    border-radius: 12px; 
+    border-top: 4px solid var(--p); 
+    text-align: center;
+}
+
+/* Analysis and Connection Lists */
+.analysis-list { 
+    text-align: left; 
+    list-style: none; 
+    padding: 0; 
+    font-size: 0.9rem; 
+    line-height: 1.8; 
+    color: #cbd5e1; 
+}
+
+.analysis-list i { color: var(--p); margin-right: 10px; }
+.active-status { color: #00ff00; font-weight: bold; }
+.score-circle { 
+    font-size: 3.5rem; 
+    font-weight: bold; 
+    color: var(--p); 
+    margin: 20px 0; 
+}
+
+/* Architecture Section Details */
+.arch-details { 
+    display: flex; 
+    justify-content: space-around; 
+    width: 100%; 
+    margin-top: 40px; 
+}
+
+.arch-item { width: 30%; text-align: center; }
+.arch-item i { font-size: 2.5rem; color: var(--p); margin-bottom: 15px; }
+
+/* Vulnerability Table Styling */
+.table-container { 
+    width: 100%; 
+    overflow-x: auto; 
+    margin-top: 20px; 
+}
+
+.v-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+
+.v-table th, .v-table td { 
+    border: 1px solid #374151; 
+    padding: 12px; 
+    text-align: left; 
+}
+
+.v-table th { background: var(--p); color: black; }
+
+/* Login Modal Styling */
+.modal { 
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.85); 
+    align-items: center; 
+    justify-content: center; 
+    z-index: 2000;
+}
+
+.modal-content { 
+    background: var(--card); 
+    padding: 40px; 
+    border-radius: 15px; 
+    width: 350px; 
+    border: 1px solid var(--p); 
+}
+
+input { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 10px 0; 
+    background: #1f2937; 
+    border: 1px solid #374151; 
+    color: white; 
+    border-radius: 5px; 
+    box-sizing: border-box;
+}
+
+.modal-submit-btn { 
+    width: 100%; 
+    padding: 12px; 
+    background: var(--p); 
+    border: none; 
+    font-weight: bold; 
+    cursor: pointer; 
+    border-radius: 5px;
+}
+
+/* Footer Styling */
+footer { 
+    padding: 30px; 
+    text-align: center; 
+    background: #030712; 
+    border-top: 1px solid #1f2937; 
+}

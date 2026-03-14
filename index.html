@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZTNA & AIUP | Zscaler Enterprise Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-user-shield"></i> ZTNA-AIUP PRO</div>
+        <ul class="nav-links">
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#vulnerability">Vulnerabilities</a></li>
+            <li><button class="nav-login-link" onclick="openLogin()">Identity Portal</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Zero Trust Network Access with Zscaler</h1>
+            <p>Securing User-to-Application Connectivity using AI-Enhanced User Protection (AIUP).</p>
+        </div>
+    </header>
+
+    <section id="dashboard" class="section">
+        <h2>AIUP Real-Time Trust Analysis</h2>
+        <div class="dashboard-grid">
+            <div class="db-card">
+                <h3>Current Trust Score</h3>
+                <div class="score-circle">85%</div>
+                <p>Status: <span style="color:#00ff00">Low Risk</span></p>
+            </div>
+            <div class="db-card">
+                <h3>Behavioral Analysis</h3>
+                <ul class="analysis-list">
+                    <li><i class="fas fa-check-circle"></i> Keystroke Dynamics Analysis</li>
+                    <li><i class="fas fa-check-circle"></i> Mouse Movement Patterns</li>
+                    <li><i class="fas fa-check-circle"></i> Geo-location Risk Profiling</li>
+                    <li><i class="fas fa-check-circle"></i> Device Posture Assessment</li>
+                    <li><i class="fas fa-check-circle"></i> App Usage Consistency Check</li>
+                    <li><i class="fas fa-check-circle"></i> Anomalous Login Detection</li>
+                </ul>
+            </div>
+            <div class="db-card">
+                <h3>Active Connections</h3>
+                <ul class="analysis-list">
+                    <li><i class="fas fa-link"></i> Internal ERP - <span class="active-status">Secure</span></li>
+                    <li><i class="fas fa-link"></i> Exam Portal - <span class="active-status">Secure</span></li>
+                    <li><i class="fas fa-link"></i> HRMS Database - <span class="active-status">Secure</span></li>
+                    <li><i class="fas fa-link"></i> Finance Dashboard - <span class="active-status">Secure</span></li>
+                    <li><i class="fas fa-link"></i> ZPA App Connector - <span class="active-status">Active</span></li>
+                    <li><i class="fas fa-link"></i> SIEM/QRadar Logs - <span class="active-status">Streaming</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="section alt-bg">
+        <h2>Technical Architecture Workflow</h2>
+        <div class="arch-details">
+            <div class="arch-item">
+                <i class="fas fa-key"></i>
+                <h4>Azure AD Identity</h4>
+                <p>SAML/OIDC based MFA verification process.</p>
+            </div>
+            <div class="arch-item">
+                <i class="fas fa-project-diagram"></i>
+                <h4>Zscaler Service Edge</h4>
+                <p>Policy enforcement and traffic inspection without public IP exposure.</p>
+            </div>
+            <div class="arch-item">
+                <i class="fas fa-server"></i>
+                <h4>App Connector</h4>
+                <p>Inside-out connection to Gin & Juice Shop server.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vulnerability" class="section">
+        <h2>Nessus Security Assessment</h2>
+        <div class="table-container">
+            <table class="v-table">
+                <thead>
+                    <tr>
+                        <th>CWE ID</th>
+                        <th>Vulnerability Name</th>
+                        <th>ZTNA Mitigation Strategy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>CWE-284</td><td>Improper Sanitization</td><td>Access is restricted to authorized identities only.</td></tr>
+                    <tr><td>CWE-395</td><td>Invalid Certificate</td><td>Zscaler enforces trusted certificate pinning.</td></tr>
+                    <tr><td>CWE-400</td><td>Resource Consumption (DoS)</td><td>Attackers cannot find the IP to launch DDoS.</td></tr>
+                    <tr><td>CWE-79</td><td>Cross-site Scripting (XSS)</td><td>Zscaler inspection blocks malicious scripts at the edge.</td></tr>
+                    <tr><td>CWE-89</td><td>SQL Injection</td><td>Application segments isolate database access from unauthorized users.</td></tr>
+                    <tr><td>CWE-200</td><td>Information Exposure</td><td>Internal IP addresses are masked via Zscaler Private Access.</td></tr>
+                    <tr><td>CWE-352</td><td>Cross-Site Request Forgery (CSRF)</td><td>AIUP monitors session behavior to detect unauthorized requests.</td></tr>
+                    <tr><td>CWE-22</td><td>Path Traversal</td><td>Granular application segmenting limits access to specific files only.</td></tr>
+                    <tr><td>CWE-522</td><td>Insufficient Credential Protection</td><td>Azure AD MFA ensures stolen credentials cannot be used alone.</td></tr>
+                    <tr><td>CWE-94</td><td>Code Injection</td><td>TLS inspection at the Service Edge blocks unauthorized command execution.</td></tr>
+                    <tr><td>CWE-601</td><td>URL Redirection to Untrusted Site</td><td>Zscaler Proxy verifies the destination reputation before allowing traffic.</td></tr>
+                    <tr><td>CWE-798</td><td>Use of Hard-coded Credentials</td><td>Identity-based access removes the need for static shared passwords.</td></tr>
+                    <tr><td>CWE-287</td><td>Improper Authentication</td><td>Continuous Adaptive Trust (AIUP) re-evaluates identity on every request.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>Project Tools: Zscaler, Nmap, Nessus, Azure AD, SIEM/QRadar</p>
+    </footer>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h2>Verify Identity</h2>
+            <input type="text" id="user" placeholder="Username">
+            <input type="password" id="pass" placeholder="Token ID">
+            <button class="modal-submit-btn" onclick="simulateZTNA()">Connect via Tunnel</button>
+            <p id="statusMsg"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
